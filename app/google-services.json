@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1048329305906",
+    "project_id": "pc03-3a52b",
+    "storage_bucket": "pc03-3a52b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048329305906:android:6838a53dba08c57252212b",
+        "android_client_info": {
+          "package_name": "soltis.tiramisu.PC03PalominoCristofer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDYbsz0v7cE31SZbZsTX5T3eGVvO0IAP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
